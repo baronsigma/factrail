@@ -1,5 +1,7 @@
 # FACTRAIL
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-baronsigma-factrail-aeb9e3ac/badge.svg)](https://www.tensorblock.co/mcp/servers/github-baronsigma-factrail-aeb9e3ac)
+
 **Evidence infrastructure for AI agents.**
 
 FACTRAIL gives agents structured, source-backed real-world evidence with provenance, freshness, conflicts, support levels, coverage, unresolved dependencies, and reusable receipts. It is a public beta: capabilities are defined and inspectable, and unsupported scope or failed sources are represented explicitly.
